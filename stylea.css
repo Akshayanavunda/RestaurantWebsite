@@ -1,0 +1,479 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+    --btn-color: #e58f00;
+    --about-sec: #1d1d23;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    outline: none;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    transition: 0.5s;
+    text-transform: capitalize;
+}
+
+html {
+    font-size: 65%;
+    scroll-behavior: smooth;
+}
+.card {
+    box-align: center;
+    max-width: 400px; /* Set a max-width for responsiveness */
+    margin: 0 auto; 
+    background: #fff;
+    margin: 5 10rem;
+    padding: 1rem;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    border-radius: 0.5rem;
+    margin-top: 100px;
+}
+.card:hover {
+    transform: scale(1.05); /* Increase the size on hover */
+    transition: transform 0.3s ease-in-out; /* Add a smooth transition effect */
+}
+    
+.star {
+    font-size: 10vh;
+    cursor: pointer;
+}
+    
+.one {
+    color: rgb(255, 0, 0);
+}
+    
+.two {
+    color: rgb(255, 106, 0);
+}
+    
+.three {
+    color: rgb(251, 255, 120);
+}
+    
+.four {
+    color: rgb(255, 255, 0);
+}
+    
+.five {
+    color: rgb(24, 159, 14);
+}
+    
+
+.header {
+    padding: 1rem 7%;
+    position: fixed;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background: #1d1d23;
+    margin-bottom: 5rem;
+}
+
+.logo img {
+    width: 60px;
+}
+
+.navbar a {
+    color: white;
+    margin: 0.5rem;
+    padding: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.navbar a:hover {
+    color: var(--btn-color);
+}
+
+.icons div {
+    color: white;
+    font-size: 1.5rem;
+    margin-right: 10px;
+    display: none;
+    margin-bottom: 5rem;
+}
+
+.icons div:hover {
+    cursor: pointer;
+}
+
+.icons a {
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border: 1px solid orange;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: 0.5s;
+    display: inline-block;
+}
+
+.contact-btn:hover {
+    transform: scale(1.1);
+    background: var(--btn-color);
+    border: 1px solid white;
+}
+
+.navbar.active {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+.quality {
+    padding: 8rem 7%; /* Increase the top and bottom padding */
+    background-image: linear-gradient(60.34deg, white 52.45%, var(--btn-color) 52.45%);
+}
+
+.main-quality {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 5rem; /* Increase the top padding */
+    padding-bottom: 5rem; /* Increase the bottom padding */
+}
+
+
+.main-inner-quality {
+    flex: 1 1 45rem;
+}
+
+.quality-content {
+    padding: 0 4rem;
+}
+
+.quality-content h1 {
+    color: var(--btn-color);
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.quality-content p {
+    color: var(--about-sec);
+    font-size: 1.5rem;
+    line-height: 30px;
+}
+
+.qulity-image {
+    width: 100%;
+}
+
+.qulity-image img {
+    width: 100%;
+    object-fit: cover;
+}
+.quality-image img:hover {
+    /* Add your hover styles here */
+    opacity: 0.8; /* Example: Reducing opacity on hover */
+    transform: scale(1.1); /* Example: Scaling the image on hover */
+    /* Add any other styles you want to apply on hover */
+}
+
+.enjoy-our-food{
+    padding: 0rem 7%;
+    background: url(enjoye.png);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.food-main-content{
+    width: 40%;
+    border: 4px solid white;
+    padding: 2rem;
+}
+.food-main-content h1{
+    color: white;
+    font-size: 35px;
+    text-align: center;
+    padding: 1rem 0;
+}
+.food-main-content p{
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 1rem 0;
+    line-height: 30px;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    background-image: url('pay.png'); /* Replace 'your-background-image.jpg' with the path to your image */
+    background-size: 500%; /* Adjust the percentage as needed */
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+#paymentForm {
+    
+    margin-top: 100px;
+    padding: 12rem 7%;
+    background-image: rgba(220, 132, 31, 0.8);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0rem auto 0;
+    transition: background-color 0.3s; /* Add transition for background-color change */
+}
+
+#paymentForm:hover {
+    background-color: rgba(220, 132, 31, 1); /* Change the background color on hover */
+}
+
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+input {
+   
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #4caf50;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+
+.branches {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.branch {
+    background-color: pink;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+    margin-bottom: 5px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.branch:hover {
+    transform: translateY(-5px);
+}
+
+
+
+
+.before{
+    background-color: #1d1d23;
+    padding: 2rem 0;
+}
+.before{
+    width: 100%;
+}
+.before img{
+
+    width: 100%;
+    object-fit: cover;
+}
+
+.footer{
+    background: #1d1d23;
+    padding: 6rem 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.main-footer{
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+}
+.main-footer img{
+    width: 200px;
+}
+.footer-navbar{
+    margin-top: 15px;
+}
+.footer-navbar a{
+    color: #e58f00;
+    font-size: 18px;
+    margin: 1rem;
+    padding: 1rem;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form {
+    flex: 1;
+    padding: 20px;
+}
+
+.contact-form h2 {
+    color: #e58f00;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: black;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #e58f04;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #e58f00;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-info {
+    flex: 1;
+    padding: 20px;
+}
+
+.contact-info h2 {
+    color:#e58f00;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+.social-icons a {
+    margin-right: 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+
+
+
+@media (max-width:767px) {
+    .header {
+        padding: 3rem;
+    }
+
+    .icons div {
+        display: initial;
+    }
+
+    .navbar {
+        position: absolute;
+        width: 100%;
+        height: 100vh;
+        left: 0;
+        top: 100%;
+        background-color: var(--btn-color);
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    }
+
+    .navbar a {
+        display: block;
+        text-align: center;
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    .home-text-content {
+        padding: 0 2rem;
+    }
+
+    .main-home {
+        padding: 2rem 0;
+    }
+
+    .home {
+        padding-top: 100px;
+    }
+
+    .home-image img {
+        transform: translate(0%, 0%);
+    }
+
+    .home-text-content {
+        margin-top: 300px;
+    }
+
+    .about-content .about-inner-content img {
+        width: 100%;
+        margin: 0;
+        padding: 1rem;
+    }
+
+    .quality-content {
+        padding: 1rem 2rem;
+    }
+
+    .quality-content h1 {
+        color: var(--about-sec);
+    }
+
+    .food-main-content {
+        width: 100%;
+        border: 4px solid white;
+        padding: 1rem;
+    }
+
+    .footer-navbar a {
+        display: block;
+    }
+}
